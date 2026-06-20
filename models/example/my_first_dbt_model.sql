@@ -25,3 +25,6 @@ from source_data
 */
 
 -- where id is not null
+
+select * 
+from `nomadic-groove-494609-g5.gz_raw_data.raw_gz_product`
